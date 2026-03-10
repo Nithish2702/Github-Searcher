@@ -1,0 +1,12 @@
+com\example\githubsearcher\dto\GithubSearchResponse$Owner.class
+com\example\githubsearcher\model\GithubRepository.class
+com\example\githubsearcher\client\GithubClient.class
+com\example\githubsearcher\repository\GithubRepositoryRepository.class
+com\example\githubsearcher\dto\SearchRequest.class
+com\example\githubsearcher\model\GithubRepository$Builder.class
+com\example\githubsearcher\dto\GithubSearchResponse.class
+com\example\githubsearcher\exception\GlobalExceptionHandler.class
+com\example\githubsearcher\service\GithubService.class
+com\example\githubsearcher\dto\GithubSearchResponse$GithubItem.class
+com\example\githubsearcher\controller\GithubController.class
+com\example\githubsearcher\GithubSearcherApplication.class
